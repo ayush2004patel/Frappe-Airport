@@ -242,3 +242,23 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+fixtures = [
+    {"dt": "Report", "filters": [["ref_doctype", "=", "Airplane Ticket"]]}
+]
+
+scheduler_events = {
+    "monthly": [
+        "airplane_mode.shop_management.utils.send_rent_reminders"
+    ]
+}
+
+# doc_events = {
+#     "Airplane Flight": {
+#         "on_update": "airplane_mode.airplane_flight.airplane_flight_utils.enqueue_gate_update"
+#     }
+# }
+
+# app_include_css = "/assets/airplane_mode/css/shop.css"
+override_whitelisted_methods = {
+    "test_email_send": "airplane_mode.api.test_email_send.test_email_send"
+}

@@ -1,0 +1,124 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "prompt",
+ "creation": "2025-05-26 12:48:04.824735",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "founding_year_section",
+  "founding_year",
+  "customer_care_number_section",
+  "customer_care_number",
+  "headquarters_section",
+  "headquarters",
+  "website_section",
+  "website",
+  "airline_logo_section",
+  "airline_logo",
+  "internal_notes_section",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "founding_year_section",
+   "fieldtype": "Section Break",
+   "label": "Founding Year"
+  },
+  {
+   "fieldname": "customer_care_number_section",
+   "fieldtype": "Section Break",
+   "label": "Customer Care Number"
+  },
+  {
+   "fieldname": "customer_care_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Customer Care Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "headquarters_section",
+   "fieldtype": "Section Break",
+   "label": "Headquarters"
+  },
+  {
+   "fieldname": "headquarters",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Headquarters",
+   "reqd": 1
+  },
+  {
+   "fieldname": "website_section",
+   "fieldtype": "Section Break",
+   "label": "Website"
+  },
+  {
+   "fieldname": "website",
+   "fieldtype": "Data",
+   "label": "Website",
+   "options": "URL"
+  },
+  {
+   "fieldname": "airline_logo_section",
+   "fieldtype": "Section Break",
+   "label": "Airline Logo"
+  },
+  {
+   "fieldname": "airline_logo",
+   "fieldtype": "Image",
+   "label": "Airline Logo"
+  },
+  {
+   "fieldname": "internal_notes_section",
+   "fieldtype": "Section Break",
+   "label": "Internal Notes"
+  },
+  {
+   "depends_on": "eval:frappe.user.has_role(\"Airport Authority Personnel\")",
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Internal Notes"
+  },
+  {
+   "fieldname": "founding_year",
+   "fieldtype": "Int",
+   "label": "Founding Year",
+   "options": "Non-negative"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "group": "Airplanes",
+   "link_doctype": "Airplane",
+   "link_fieldname": "airline"
+  }
+ ],
+ "modified": "2025-05-30 22:01:14.236277",
+ "modified_by": "Administrator",
+ "module": "Airplane Mode",
+ "name": "Airline",
+ "naming_rule": "Set by user",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

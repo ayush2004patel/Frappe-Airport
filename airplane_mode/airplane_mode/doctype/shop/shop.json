@@ -1,0 +1,169 @@
+{
+ "actions": [],
+ "allow_guest_to_view": 1,
+ "allow_rename": 1,
+ "autoname": "shop_name",
+ "creation": "2025-05-29 12:31:55.010467",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "shop_number_section",
+  "shop_number",
+  "shop_name_section",
+  "shop_name",
+  "shop_type_section",
+  "shop_type",
+  "airport_section",
+  "airport",
+  "areasq_ft_section",
+  "area",
+  "is_available_for_lease_section",
+  "is_available",
+  "tenant_section",
+  "tenant",
+  "rent_amount_section",
+  "rent_amount",
+  "rent_expiry_date_section",
+  "rent_expiry_date",
+  "route_section",
+  "route"
+ ],
+ "fields": [
+  {
+   "fieldname": "shop_number_section",
+   "fieldtype": "Section Break",
+   "label": "Shop Number"
+  },
+  {
+   "fieldname": "shop_number",
+   "fieldtype": "Data",
+   "label": "Shop Number"
+  },
+  {
+   "fieldname": "shop_name_section",
+   "fieldtype": "Section Break",
+   "label": "Shop Name"
+  },
+  {
+   "fieldname": "shop_name",
+   "fieldtype": "Data",
+   "label": "Shop Name"
+  },
+  {
+   "fieldname": "shop_type_section",
+   "fieldtype": "Section Break",
+   "label": "Shop Type"
+  },
+  {
+   "fieldname": "shop_type",
+   "fieldtype": "Link",
+   "label": "Shop Type",
+   "options": "Shop Type"
+  },
+  {
+   "fieldname": "airport_section",
+   "fieldtype": "Section Break",
+   "label": "Airport"
+  },
+  {
+   "fieldname": "airport",
+   "fieldtype": "Link",
+   "label": "Airport",
+   "options": "Airport"
+  },
+  {
+   "fieldname": "areasq_ft_section",
+   "fieldtype": "Section Break",
+   "label": "Area(sq. ft)"
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Float",
+   "label": "Area(sq. ft)"
+  },
+  {
+   "fieldname": "is_available_for_lease_section",
+   "fieldtype": "Section Break",
+   "label": "Is Available for Lease"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_available",
+   "fieldtype": "Check",
+   "label": "Is Available for Lease"
+  },
+  {
+   "fieldname": "tenant_section",
+   "fieldtype": "Section Break",
+   "label": "Tenant"
+  },
+  {
+   "fieldname": "tenant",
+   "fieldtype": "Link",
+   "label": "Tenant",
+   "options": "Tenant"
+  },
+  {
+   "fieldname": "rent_amount_section",
+   "fieldtype": "Section Break",
+   "label": "Rent Amount"
+  },
+  {
+   "fieldname": "rent_amount",
+   "fieldtype": "Currency",
+   "label": "Rent Amount"
+  },
+  {
+   "fieldname": "rent_expiry_date_section",
+   "fieldtype": "Section Break",
+   "label": "Rent Expiry Date"
+  },
+  {
+   "fieldname": "rent_expiry_date",
+   "fieldtype": "Date",
+   "label": "Rent Expiry Date"
+  },
+  {
+   "fieldname": "route_section",
+   "fieldtype": "Section Break",
+   "label": "Route"
+  },
+  {
+   "default": "shops/{{ name }}",
+   "fieldname": "route",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Route"
+  }
+ ],
+ "grid_page_length": 50,
+ "has_web_view": 1,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-05-30 10:36:22.873807",
+ "modified_by": "Administrator",
+ "module": "Airplane Mode",
+ "name": "Shop",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "route": "shops/&lt;name&gt;",
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "shop_name"
+}

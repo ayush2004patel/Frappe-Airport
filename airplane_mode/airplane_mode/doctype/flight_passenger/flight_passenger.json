@@ -1,0 +1,123 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2025-05-26 15:23:39.129403",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "first_name_section",
+  "first_name",
+  "middle_name_section",
+  "middle_name",
+  "last_name_section",
+  "last_name",
+  "full_name_section",
+  "full_name",
+  "email_section",
+  "email",
+  "date_of_birth_section",
+  "date_of_birth"
+ ],
+ "fields": [
+  {
+   "fieldname": "first_name_section",
+   "fieldtype": "Section Break",
+   "label": "First Name"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "last_name_section",
+   "fieldtype": "Section Break",
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "date_of_birth_section",
+   "fieldtype": "Section Break",
+   "label": "Date Of Birth"
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Date Of Birth",
+   "reqd": 1
+  },
+  {
+   "fieldname": "full_name_section",
+   "fieldtype": "Section Break",
+   "label": "Full Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name"
+  },
+  {
+   "fieldname": "middle_name_section",
+   "fieldtype": "Section Break",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "email_section",
+   "fieldtype": "Section Break",
+   "label": "Email"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "options": "Email"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Airplane Ticket",
+   "link_fieldname": "passenger"
+  }
+ ],
+ "modified": "2025-06-02 14:28:22.827495",
+ "modified_by": "Administrator",
+ "module": "Airplane Mode",
+ "name": "Flight Passenger",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "full_name"
+}

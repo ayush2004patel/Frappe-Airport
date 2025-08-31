@@ -1,0 +1,222 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "TICKET-.####",
+ "creation": "2025-05-27 23:26:08.950296",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "airplane_flight_section",
+  "airplane_flight",
+  "passenger_section",
+  "passenger_name",
+  "email_section",
+  "email",
+  "airline_section",
+  "airline",
+  "airplane_section",
+  "airplane",
+  "from_airport_section",
+  "from_airport",
+  "to_airport_section",
+  "to_airport",
+  "departure_time_section",
+  "departure_time",
+  "arrival_time_section",
+  "arrival_time",
+  "addons_section",
+  "addons",
+  "seat_number_section",
+  "seat_number",
+  "meal_section",
+  "meal",
+  "gate_number_section",
+  "gate_number",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "airplane_flight_section",
+   "fieldtype": "Section Break",
+   "label": "Airplane Flight"
+  },
+  {
+   "fieldname": "airplane_flight",
+   "fieldtype": "Link",
+   "label": "Airplane Flight",
+   "options": "Airplane Flight"
+  },
+  {
+   "fieldname": "airline_section",
+   "fieldtype": "Section Break",
+   "label": "Airline"
+  },
+  {
+   "fetch_from": "airplane_flight.airline",
+   "fieldname": "airline",
+   "fieldtype": "Data",
+   "label": "Airline",
+   "read_only": 1
+  },
+  {
+   "fieldname": "airplane_section",
+   "fieldtype": "Section Break",
+   "label": "Airplane"
+  },
+  {
+   "fetch_from": "airplane_flight.flight_number",
+   "fieldname": "airplane",
+   "fieldtype": "Data",
+   "label": "Airplane"
+  },
+  {
+   "fieldname": "from_airport_section",
+   "fieldtype": "Section Break",
+   "label": "From Airport"
+  },
+  {
+   "fetch_from": "airplane_flight.from_airport",
+   "fieldname": "from_airport",
+   "fieldtype": "Data",
+   "label": "From Airport",
+   "read_only": 1
+  },
+  {
+   "fieldname": "to_airport_section",
+   "fieldtype": "Section Break",
+   "label": "To Airport"
+  },
+  {
+   "fetch_from": "airplane_flight.to_airport",
+   "fieldname": "to_airport",
+   "fieldtype": "Data",
+   "label": "To Airport",
+   "read_only": 1
+  },
+  {
+   "fieldname": "departure_time_section",
+   "fieldtype": "Section Break",
+   "label": "Departure Time"
+  },
+  {
+   "fetch_from": "airplane_flight.departure_time",
+   "fieldname": "departure_time",
+   "fieldtype": "Datetime",
+   "label": "Departure Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "arrival_time_section",
+   "fieldtype": "Section Break",
+   "label": "Arrival Time"
+  },
+  {
+   "fieldname": "arrival_time",
+   "fieldtype": "Datetime",
+   "label": "Arrival Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "passenger_section",
+   "fieldtype": "Section Break",
+   "label": "Passenger Name"
+  },
+  {
+   "fieldname": "addons_section",
+   "fieldtype": "Section Break",
+   "label": "Addons"
+  },
+  {
+   "fieldname": "addons",
+   "fieldtype": "Table",
+   "label": "Addons",
+   "options": "Ticket Addon"
+  },
+  {
+   "fieldname": "meal_section",
+   "fieldtype": "Section Break",
+   "label": "Meal"
+  },
+  {
+   "fieldname": "meal",
+   "fieldtype": "Select",
+   "label": "Meal",
+   "options": "Vegetarian\nNon-Vegetarian\nVegan\nGluten-Free\nChild Meal\nNone"
+  },
+  {
+   "fieldname": "gate_number_section",
+   "fieldtype": "Section Break",
+   "label": "Gate Number"
+  },
+  {
+   "fieldname": "gate_number",
+   "fieldtype": "Data",
+   "label": "Gate Number"
+  },
+  {
+   "fieldname": "email_section",
+   "fieldtype": "Section Break",
+   "label": "Email"
+  },
+  {
+   "fetch_from": "passenger_name.email",
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "seat_number_section",
+   "fieldtype": "Section Break",
+   "label": "Seat Number"
+  },
+  {
+   "fieldname": "seat_number",
+   "fieldtype": "Data",
+   "label": "Seat Number"
+  },
+  {
+   "fieldname": "passenger_name",
+   "fieldtype": "Link",
+   "label": "Passenger Name",
+   "options": "Flight Passenger"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Airplane Ticket",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-06-02 15:14:37.941469",
+ "modified_by": "Administrator",
+ "module": "Airplane Mode",
+ "name": "Airplane Ticket",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_order": "DESC",
+ "states": []
+}

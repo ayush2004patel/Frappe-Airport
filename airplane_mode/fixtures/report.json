@@ -1,0 +1,34 @@
+[
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "No",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2025-05-28 21:49:54.468925",
+  "module": "Airplane Mode",
+  "name": "Revenue by Airline",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Airplane Ticket",
+  "reference_report": null,
+  "report_name": "Revenue by Airline",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Revenue by Airline",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   }
+  ],
+  "timeout": 0
+ }
+]

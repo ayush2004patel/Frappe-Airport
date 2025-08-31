@@ -1,0 +1,50 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-05-28 17:59:46.614127",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "seat_number_section",
+  "seat_number",
+  "seat_type_section",
+  "seat_type"
+ ],
+ "fields": [
+  {
+   "fieldname": "seat_number_section",
+   "fieldtype": "Section Break",
+   "label": "Seat Number"
+  },
+  {
+   "fieldname": "seat_number",
+   "fieldtype": "Data",
+   "label": "Seat Number"
+  },
+  {
+   "fieldname": "seat_type_section",
+   "fieldtype": "Section Break",
+   "label": "Seat Type"
+  },
+  {
+   "fieldname": "seat_type",
+   "fieldtype": "Select",
+   "label": "Seat Type",
+   "options": "Window\nMiddle\nAisle"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-05-28 18:01:07.082154",
+ "modified_by": "Administrator",
+ "module": "Airplane Mode",
+ "name": "Airplane Seats",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
